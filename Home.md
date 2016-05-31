@@ -1,7 +1,10 @@
 Welcome to the project wiki!
 
+# Objective
 
-This project aims to use an SDN controller ([Ryu](https://osrg.github.io/ryu/)) and a physical OpenFlow SDN switch ([Zodiac FX](http://northboundnetworks.com/collections/zodiac-fx)) to monitor NETFLIX usage among one or more users. A rough overview of the project is detailed below.
+This project aims to use an SDN controller ([Ryu](https://osrg.github.io/ryu/)) and a physical OpenFlow SDN switch ([Zodiac FX](http://northboundnetworks.com/collections/zodiac-fx)) to monitor Netflix usage among one or more users. A rough overview of the project is detailed below.
+
+# Network Setup
 
 The setup is as follows:
 
@@ -11,7 +14,7 @@ The setup is as follows:
 
 > _Note 2: Using a second router increases the number of users that can be connected instead of being limited by the number of ports on the Zodiac FX switch. Also, it simplifies the code that needs to be written on the Zodiac FX._
 
-> _Note 3: The second router (right) has DHCP disabled to avoid double NAT which could be a problem while trying to stream NETFLIX. With single NAT, the user would be assigned an IP address by the first router (which has DHCP enabled)._ 
+> _Note 3: The second router (right) has DHCP disabled to avoid double NAT which could be a problem while trying to stream Netflix. With single NAT, the user would be assigned an IP address by the first router (which has DHCP enabled)._ 
 
 Before we begin, the Zodiac FX must be configured (this can be done by accessing the CLI using a serial communication tool like minicom). While configuring the Zodiac FX, keep in mind that:
 
@@ -69,3 +72,11 @@ Here is the output to GET after installing the two flows:
 >     }
 >   ]
 > }
+
+Then, flows are installed for all IP ranges known to be associated with Netflix. These IP ranges are read from a plaintext list of IP ranges scraped from the [Hurricane Electric BGP Toolkit](http://bgp.he.net/AS2906#_prefixes) - the [file](https://github.com/spectrogram/Foxcatcher/blob/master/iplist.txt) can be found in the repo. These flows have a higher priority than the initial flows in order for them to take precedence. 
+
+Upon a match with these Netflix flows (for example, when a client begins watching a Netflix video), the packet is sent to the controller, where a separate PACKET_IN function will add a new flow. 
+
+(Explain about the packet in handler here when done)
+
+The new flow matches the client's MAC address, effectively allowing the switch to track the Netflix usage of each client.
