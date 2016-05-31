@@ -21,6 +21,6 @@ _Note 2: The second router (right) has DHCP disabled to avoid double NAT which c
 
 **Next, we need to insert flows on the Zodiac FX switch using REST APIs . To do this, we run an OpenFlow Controller REST API app on RYU called [ofctl_rest](http://ryu.readthedocs.io/en/latest/app/ofctl.html).**
 
-**Initially there will be two basic flows on the Zodiac FX to make it act as a dumb switch. Packets coming in to Port 1 would be forwarded to Port 2 and packets coming in to Port 2 would be forwarded in to Port 1. **
+**Initially there will be two basic flows on the Zodiac FX to make it act as a dumb switch. Packets coming in to Port 1 would be forwarded to Port 2 and packets coming in to Port 2 would be forwarded in to Port 1.**
 
 
