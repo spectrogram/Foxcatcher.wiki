@@ -1,9 +1,9 @@
-Welcome to the project wiki!
+**Welcome to the project wiki!**
 
 
-This project aims to use an SDN controller ([Ryu](https://osrg.github.io/ryu/)) and a physical OpenFlow SDN switch ([Zodiac FX](http://northboundnetworks.com/collections/zodiac-fx)) to monitor NETFLIX usage among one or more users. 
+**This project aims to use an SDN controller ([Ryu](https://osrg.github.io/ryu/)) and a physical OpenFlow SDN switch ([Zodiac FX](http://northboundnetworks.com/collections/zodiac-fx)) to monitor NETFLIX usage among one or more users. **
 
-The setup is as follows:
+**The setup is as follows:**
 
 ![](http://s33.postimg.org/fb1f7jqrj/Picture1.jpg)
 
@@ -13,10 +13,10 @@ _Note 3: Using a second router increases the number of users that can be connect
 
 _Note 2: The second router (right) has DHCP disabled to avoid double NAT which could be a problem while trying to stream NETFLIX. With single NAT, the user would be assigned an IP address by the first router (which has DHCP enabled)._ 
 
-Before we begin, the Zodiac FX must be configured (this can be done by accessing the CLI using a serial communication tool like minicom). While configuring the Zodiac FX, keep in mind that:
+**Before we begin, the Zodiac FX must be configured (this can be done by accessing the CLI using a serial communication tool like minicom). While configuring the Zodiac FX, keep in mind that:**
 
-1. The Controller IP address must point to the IP address of the computer running RYU.
-2. The Gateway IP must be set to that of the first router (i.e. the router connected directly to the ethernet wall port)
+**1. The Controller IP address must point to the IP address of the computer running RYU.**
+**2. The Gateway IP must be set to that of the first router (i.e. the router connected directly to the ethernet wall port)**
 
-Next, we need to insert flows on the Zodiac FX switch using REST APIs . To do this, we run an OpenFlow Controller REST API app on RYU called [ofctl_rest](http://ryu.readthedocs.io/en/latest/app/ofctl.html).
+**Next, we need to insert flows on the Zodiac FX switch using REST APIs . To do this, we run an OpenFlow Controller REST API app on RYU called [ofctl_rest](http://ryu.readthedocs.io/en/latest/app/ofctl.html).**
 
