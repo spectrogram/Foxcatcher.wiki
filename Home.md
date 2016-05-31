@@ -27,7 +27,7 @@ Here is the output to GET after installing the two flows:
 
 > {
 >   "123917682135395": [
-
+>
 >     {
 >       "actions": [
 >         "OUTPUT:2"
@@ -47,7 +47,7 @@ Here is the output to GET after installing the two flows:
 >         "in_port": 1
 >       }
 >     },
-
+>
 >     {
 >       "actions": [
 >         "OUTPUT:1"
@@ -69,3 +69,4 @@ Here is the output to GET after installing the two flows:
 >     }
 >   ]
 > }
+>
