@@ -5,4 +5,4 @@ This project aims to use an SDN controller ([Ryu](https://osrg.github.io/ryu/)) 
 
 Our setup is as follows:
 
-![](http://postimg.org/image/xrtfyf517/)
+![]([url=http://postimg.org/image/xrtfyf517/][img]http://s33.postimg.org/xrtfyf517/Picture1.jpg[/img][/url])
