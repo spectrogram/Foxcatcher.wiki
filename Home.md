@@ -23,4 +23,45 @@ Next, we need to insert flows on the Zodiac FX switch using REST APIs . To do th
 
 Initially, there will be two basic flows on the Zodiac FX to make it act as a dumb switch. Packets coming in to Port 1 would be forwarded to Port 2 and packets coming in to Port 2 would be forwarded to Port 1. This would simply allow the users to access the internet.
 
-
+`{
+  "123917682135395": [
+    {
+      "actions": [
+        "OUTPUT:2"
+      ],
+      "idle_timeout": 0,
+      "cookie": 0,
+      "packet_count": 0,
+      "hard_timeout": 0,
+      "byte_count": 0,
+      "duration_sec": 102,
+      "duration_nsec": 0,
+      "priority": 11111,
+      "length": 88,
+      "flags": 0,
+      "table_id": 0,
+      "match": {
+        "in_port": 1
+      }
+    },
+    {
+      "actions": [
+        "OUTPUT:1"
+      ],
+      "idle_timeout": 0,
+      "cookie": 0,
+      "packet_count": 0,
+      "hard_timeout": 0,
+      "byte_count": 0,
+      "duration_sec": 35,
+      "duration_nsec": 0,
+      "priority": 11111,
+      "length": 88,
+      "flags": 0,
+      "table_id": 0,
+      "match": {
+        "in_port": 2
+      }
+    }
+  ]
+}`
