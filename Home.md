@@ -18,3 +18,5 @@ Before we begin, the Zodiac FX must be configured (this can be done by accessing
 1. The Controller IP address must point to the IP address of the computer running RYU.
 2. The Gateway IP must be set to that of the first router (i.e. the router connected directly to the ethernet wall port)
 
+Next, we need to insert flows on the Zodiac FX switch using REST APIs . To do this, we run an OpenFlow Controller REST API app on RYU called [ofctl_rest](http://ryu.readthedocs.io/en/latest/app/ofctl.html).
+
