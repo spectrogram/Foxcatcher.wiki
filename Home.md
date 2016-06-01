@@ -10,6 +10,8 @@ The setup is as follows:
 
 ![](http://s33.postimg.org/fb1f7jqrj/Picture1.jpg)
 
+![](http://s33.postimg.org/yhoc3j1bj/Picture2.jpg)
+
 > _Note 1: In some large establishments (eg. universities), it may be their policy to avoid having multiple users (i.e. multiple MAC addresses) connected to the same ethernet port. Thus, a switch would end up being blocked if connected directly. However, using a router in between the switch and the ethernet port can overcome this problem as the router would be seen only as one MAC address._
 
 > _Note 2: Using a second router increases the number of users that can be connected instead of being limited by the number of ports on the Zodiac FX switch. Also, it simplifies the code that needs to be written on the Zodiac FX._
