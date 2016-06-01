@@ -9,6 +9,6 @@ Check your Zodiac FX version. Paul Zanna mentions [here](http://forums.northboun
 So upgrade your Zodiac FX firmware to the latest version. For this project, we used version 0.58. More details on how to upgrade to this version can be found in the [user guide](http://forums.northboundnetworks.com/downloads/zodiac_fx/guides/ZodiacFX_UserGuide_0216.pdf) and in the [forum](http://forums.northboundnetworks.com/index.php?topic=112.0).
 
 
-1. Zodiac Fx is not showing all my flows.
+2. Zodiac Fx is not showing all my flows.
 
 The latest firmware version (0.61) only allowed us to add 69 flows and no more than that. We used version 0.58 as it supported up to 128 flows. Also, for this reason, we were not able to implement the project fully and had to settle with monitoring traffic from a particular Netflix video stream. Future firmware updates may possibly allow more flows to be inserted.
