@@ -1,6 +1,6 @@
 We list here some problems that you're likely to face.
 
-1. I'm able to access some sites (like Google, Youtube, etc) but not others (Netflix, Yahoo, etc) from the user laptop.
+* I'm able to access some sites (like Google, Youtube, etc) but not others (Netflix, Yahoo, etc) from the user laptop.
 
 Check your Zodiac FX version. Paul Zanna mentions [here](http://forums.northboundnetworks.com/index.php?topic=177.msg465#new) that
 
@@ -8,6 +8,6 @@ Check your Zodiac FX version. Paul Zanna mentions [here](http://forums.northboun
 
 So upgrade your Zodiac FX firmware to the latest version. For this project, we used version 0.58. More details on how to upgrade to this version can be found in the [user guide](http://forums.northboundnetworks.com/downloads/zodiac_fx/guides/ZodiacFX_UserGuide_0216.pdf) and in the [forum](http://forums.northboundnetworks.com/index.php?topic=112.0).
 
-2. The Zodiac is not showing all my flows.
+* The Zodiac is not showing all my flows.
 
 The latest firmware version (0.61) only allowed us to add 69 flows and no more than that - this is probably due to a bug in the firmware, as the latest version is supposed to be able to support up to 512 flows. We used version 0.58 as we were able to add up to 128 flows. 
