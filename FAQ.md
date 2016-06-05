@@ -19,3 +19,6 @@ This is a known issue for firmware version 0.61. No updates have been released y
 ### Why aren't all 130 Netflix IP ranges added to the Zodiac?
 
 Because of the firmware issues mentioned above, and also because the Zodiac appears to be unable to match on IP ranges (which seems like a significant oversight).
+
+### Why do the packet counts keep going up after the Netflix streams stop?
+We believe it's because the Zodiac is unable to send packets to the controller quickly enough. However it could also be a faulty Zodiac (the one demonstrated in the video frequently stops replying to OpenFlow feature request messages). 
