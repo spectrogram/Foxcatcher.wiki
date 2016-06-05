@@ -15,3 +15,7 @@ The latest firmware version (0.61) only allowed us to add 69 flows and no more t
 ### The flow duration retrieved from Zodiac FX appears longer than it should be.
 
 This is a known issue for firmware version 0.61. No updates have been released yet to rectify this.
+
+### Why aren't all 130 Netflix IP ranges added to the Zodiac?
+
+Because of the firmware issues mentioned above, and also because the Zodiac appears to be unable to match on IP ranges (which seems like a significant oversight).
