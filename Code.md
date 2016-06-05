@@ -15,10 +15,18 @@ If the frame does not meet the condition, it is simply ignored (as it's already 
 ## netflix_monitor
 This app is the [simple monitor](https://github.com/osrg/ryu-book/blob/master/en/source/sources/simple_monitor.py) Ryu app example with a minor tweak. It outputs flow information and statistics in JSON format every 10 seconds to a file named **jsonout.json**, which is then parsed by the plot script.
 
+[Example](https://github.com/spectrogram/Foxcatcher/blob/master/jsonout.json) [output](https://github.com/spectrogram/Foxcatcher/blob/master/goodout2.json) can be [found](https://github.com/spectrogram/Foxcatcher/blob/master/goodout3.json) in the repository.
+
 ## plot
 _This file was misnamed. It doesn't plot anything._
 
 Displays flow statistics in the terminal. It reads the **jsonout.json** file output by the **netflix_monitor** app every 10 seconds and parses it using the JSON module. It then displays the needed information (client MAC address, byte count, packet count and flow duration) in the terminal.
+
+Example output: 
+`Client               | Packets         | Bytes           | Duration (s)   `
+`-----------------------------------------------------------------------   `
+`e0:c7:67:65:b2:3b    | 61028           | 80585771        | 485            `
+`f0:cb:a1:04:3d:46    | 2059            | 2900724         | 64             `
 
 ***
 
