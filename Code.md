@@ -23,10 +23,11 @@ _This file was misnamed. It doesn't plot anything._
 Displays flow statistics in the terminal. It reads the **jsonout.json** file output by the **netflix_monitor** app every 10 seconds and parses it using the JSON module. It then displays the needed information (client MAC address, byte count, packet count and flow duration) in the terminal.
 
 Example output: 
-`Client               | Packets         | Bytes           | Duration (s)   `
-`-----------------------------------------------------------------------   `
-`e0:c7:67:65:b2:3b    | 61028           | 80585771        | 485            `
-`f0:cb:a1:04:3d:46    | 2059            | 2900724         | 64             `
+
+> Client               | Packets         | Bytes           | Duration (s)   
+> 
+> e0:c7:67:65:b2:3b    | 61028           | 80585771        | 485            
+> f0:cb:a1:04:3d:46    | 2059            | 2900724         | 64             
 
 ***
 
