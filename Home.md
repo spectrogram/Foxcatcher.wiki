@@ -10,7 +10,6 @@ The setup is as follows:
 
 ![](http://s33.postimg.org/fb1f7jqrj/Picture1.jpg)
 
-![](http://s33.postimg.org/5vsiew967/Picture2.jpg)
 
 * Note 1: In some large establishments (eg. universities), it may be their policy to avoid having multiple users (i.e. multiple MAC addresses) connected to the same ethernet port. Thus, a switch would end up being blocked if connected directly. However, using a router in between the switch and the ethernet port can overcome this problem as the router would be seen only as one MAC address._
 
